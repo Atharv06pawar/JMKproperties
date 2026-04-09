@@ -17,7 +17,7 @@ export function ContactForm() {
     event.preventDefault();
     const whatsappBaseUrl = business.whatsappHref.split("?")[0];
 
-    const inquiry = `Hello JMK Properties,
+    const inquiry = `Hello JMK Real Estate,
 
 Name: ${form.name}
 Phone: ${form.phone}
@@ -77,7 +77,7 @@ Requirement: ${form.message}`;
         </div>
         <button
           type="submit"
-          className="inline-flex justify-center rounded-full bg-[var(--navy-950)] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[var(--navy-800)]"
+          className="inline-flex justify-center rounded-full bg-[var(--navy-950)] px-6 py-3 text-sm font-semibold text-white shadow-[0_16px_40px_rgba(8,23,45,0.24)] transition-all duration-300 hover:scale-105 hover:bg-[var(--navy-800)] hover:shadow-[0_22px_48px_rgba(8,23,45,0.3)]"
         >
           Send Inquiry on WhatsApp
         </button>

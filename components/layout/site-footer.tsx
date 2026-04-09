@@ -9,8 +9,7 @@ export function SiteFooter() {
           <div>
             <p className="text-2xl font-semibold">{business.name}</p>
             <p className="mt-4 max-w-md text-sm leading-7 text-white/70">
-              Premium real estate guidance for buyers, sellers, and investors looking for clarity in
-              Mysuru’s evolving property market.
+              Premium real estate guidance for buyers, sellers, and investors in Betul, Madhya Pradesh.
             </p>
           </div>
 
@@ -49,7 +48,7 @@ export function SiteFooter() {
         </div>
 
         <div className="mt-10 border-t border-white/10 pt-6 text-sm text-white/50">
-          © {new Date().getFullYear()} {business.name}. All rights reserved.
+          Copyright {new Date().getFullYear()} {business.name}. All rights reserved.
         </div>
       </Container>
     </footer>

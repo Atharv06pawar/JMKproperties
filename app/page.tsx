@@ -6,6 +6,7 @@ import { HeroSection } from "@/components/sections/hero-section";
 import { ListingsSection } from "@/components/sections/listings-section";
 import { ServicesSection } from "@/components/sections/services-section";
 import { TestimonialsSection } from "@/components/sections/testimonials-section";
+import { WhatsAppGroupSection } from "@/components/sections/whatsapp-group-section";
 import { WhyChooseUsSection } from "@/components/sections/why-choose-us-section";
 import { FloatingWhatsApp } from "@/components/ui/floating-whatsapp";
 import { getProperties } from "@/lib/sheets";
@@ -18,6 +19,7 @@ export default async function Home() {
       <SiteHeader />
       <main className="overflow-x-hidden">
         <HeroSection />
+        <WhatsAppGroupSection />
         <AboutSection />
         <ServicesSection />
         <ListingsSection properties={properties} />

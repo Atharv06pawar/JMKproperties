@@ -38,7 +38,7 @@ export function SiteHeader() {
           <div className="hidden items-center gap-4 md:flex">
             <a
               href={business.phoneHref}
-              className="inline-flex items-center gap-2 rounded-full bg-[var(--gold-500)] px-5 py-3 text-sm font-semibold text-[var(--navy-950)] transition-colors hover:bg-[var(--gold-400)]"
+              className="inline-flex items-center gap-2 rounded-full bg-[var(--gold-500)] px-5 py-3 text-sm font-semibold text-[var(--navy-950)] shadow-[0_14px_40px_rgba(201,166,107,0.28)] transition-all duration-300 hover:scale-105 hover:bg-[var(--gold-400)] hover:shadow-[0_20px_45px_rgba(201,166,107,0.36)]"
             >
               <Phone className="h-4 w-4" />
               Call Now
@@ -70,7 +70,7 @@ export function SiteHeader() {
               ))}
               <a
                 href={business.phoneHref}
-                className="mt-2 inline-flex items-center justify-center rounded-full bg-[var(--gold-500)] px-5 py-3 text-sm font-semibold text-[var(--navy-950)]"
+                className="mt-2 inline-flex items-center justify-center rounded-full bg-[var(--gold-500)] px-5 py-3 text-sm font-semibold text-[var(--navy-950)] shadow-[0_14px_40px_rgba(201,166,107,0.28)] transition-all duration-300 hover:scale-105 hover:bg-[var(--gold-400)] hover:shadow-[0_20px_45px_rgba(201,166,107,0.36)]"
               >
                 Call Now
               </a>

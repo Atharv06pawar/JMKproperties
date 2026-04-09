@@ -15,7 +15,7 @@ export function ContactSection() {
             <SectionHeading
               eyebrow="Contact"
               title="Start the conversation and move your next property decision forward."
-              description="Reach out for verified property options, selling support, investment guidance, or documentation help in Mysuru."
+              description="Reach out for verified property options, selling support, investment guidance, or documentation help in Betul."
             />
 
             <div className="mt-8 grid gap-4">
@@ -62,7 +62,7 @@ export function ContactSection() {
                   className="contact-map"
                   allowFullScreen
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="JMK Properties Location"
+                  title="JMK Real Estate Location"
                 />
               </div>
             </div>
@@ -78,4 +78,3 @@ export function ContactSection() {
     </section>
   );
 }
-

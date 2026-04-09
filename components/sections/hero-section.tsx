@@ -14,20 +14,24 @@ export function HeroSection() {
         <div className="grid items-center gap-14 lg:grid-cols-[1.1fr_0.9fr]">
           <AnimatedSection>
             <span className="inline-flex rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs font-semibold uppercase tracking-[0.24em] text-[var(--gold-400)]">
-              Trusted Real Estate Consultant in Mysuru
+              Trusted Real Estate Consultant in Betul, Madhya Pradesh
             </span>
             <h1 className="mt-6 max-w-3xl text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">
-              Find Your Perfect Property in Mysuru
+              Find Verified Properties in Betul
             </h1>
-            <p className="mt-6 max-w-2xl text-base leading-8 text-white/75 sm:text-lg">
-              JMK Properties helps buyers, sellers, and investors move with confidence through
-              verified opportunities, transparent advice, and local market expertise.
+            <p className="mt-6 max-w-2xl text-base leading-8 text-white/80 sm:text-lg">
+              Buy, Sell & Invest in Betul with Trusted Local Experts. JMK Real Estate helps buyers,
+              sellers, and investors move with confidence through verified opportunities,
+              transparent advice, and local market expertise.
+            </p>
+            <p className="mt-6 inline-flex rounded-full border border-[rgba(201,166,107,0.28)] bg-[rgba(201,166,107,0.12)] px-4 py-2 text-sm font-semibold text-[var(--gold-400)] shadow-[0_10px_30px_rgba(201,166,107,0.18)]">
+              Call Now for Instant Property Deals
             </p>
 
             <div className="mt-9 flex flex-col gap-4 sm:flex-row">
               <a
                 href={business.phoneHref}
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-[var(--gold-500)] px-6 py-3.5 text-sm font-semibold text-[var(--navy-950)] transition-colors hover:bg-[var(--gold-400)]"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-[var(--gold-500)] px-7 py-4 text-base font-semibold text-[var(--navy-950)] shadow-[0_18px_45px_rgba(201,166,107,0.32)] transition-all duration-300 hover:scale-105 hover:bg-[var(--gold-400)] hover:shadow-[0_24px_55px_rgba(201,166,107,0.38)]"
               >
                 <Phone className="h-4 w-4" />
                 Call Now
@@ -36,7 +40,7 @@ export function HeroSection() {
                 href={business.whatsappHref}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center justify-center gap-2 rounded-full border border-white/[0.18] bg-white/[0.06] px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-white/[0.12]"
+                className="inline-flex items-center justify-center gap-2 rounded-full border border-white/[0.18] bg-white/[0.08] px-7 py-4 text-base font-semibold text-white shadow-[0_16px_40px_rgba(0,0,0,0.18)] transition-all duration-300 hover:scale-105 hover:bg-white/[0.14] hover:shadow-[0_22px_52px_rgba(0,0,0,0.24)]"
               >
                 WhatsApp Inquiry
                 <ArrowRight className="h-4 w-4" />

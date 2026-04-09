@@ -10,9 +10,9 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://jmkproperties.example"),
-  title: "JMK Properties | Premium Real Estate Consultant in Mysuru",
+  title: "JMK Real Estate | Premium Real Estate Consultant in Betul",
   description:
-    "Discover verified property opportunities in Mysuru with JMK Properties. Trusted guidance for buying, selling, investments, and documentation support.",
+    "Discover verified property opportunities in Betul with JMK Real Estate. Trusted guidance for buying, selling, investments, and documentation support.",
 };
 
 export const viewport: Viewport = {
@@ -30,4 +30,3 @@ export default function RootLayout({ children }: RootLayoutProps) {
     </html>
   );
 }
-

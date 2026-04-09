@@ -13,7 +13,7 @@ export function WhyChooseUsSection() {
           <AnimatedSection>
             <SectionHeading
               eyebrow="Why Choose Us"
-              title="A real estate partner that values trust as much as results."
+              title="Why Choose JMK Real Estate?"
               description="The experience is designed to feel polished, transparent, and genuinely helpful from your first inquiry onward."
               tone="light"
             />
@@ -22,7 +22,7 @@ export function WhyChooseUsSection() {
                 href={business.whatsappHref}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full bg-[var(--gold-500)] px-6 py-3 text-sm font-semibold text-[var(--navy-950)] transition-colors hover:bg-[var(--gold-400)]"
+                className="inline-flex items-center gap-2 rounded-full bg-[var(--gold-500)] px-6 py-3 text-sm font-semibold text-[var(--navy-950)] shadow-[0_16px_40px_rgba(201,166,107,0.28)] transition-all duration-300 hover:scale-105 hover:bg-[var(--gold-400)] hover:shadow-[0_22px_55px_rgba(201,166,107,0.36)]"
               >
                 Start Your Inquiry
                 <ArrowRight className="h-4 w-4" />

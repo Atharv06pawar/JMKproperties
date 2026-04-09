@@ -14,9 +14,9 @@ export function ListingsSection({ properties }: ListingsSectionProps) {
       <Container>
         <AnimatedSection>
           <SectionHeading
-            eyebrow="Featured Listings"
-            title="Curated opportunities that match modern living and smart investment goals."
-            description="A premium selection of residential and investment-focused options across some of Mysuru's most desirable and high-potential locations."
+            eyebrow="Latest Properties"
+            title="Latest Properties in Betul"
+            description="A premium selection of residential and investment-focused options across Betul's most desirable and high-potential locations."
           />
         </AnimatedSection>
 

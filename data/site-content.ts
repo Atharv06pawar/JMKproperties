@@ -11,14 +11,14 @@ import {
 } from "lucide-react";
 
 export const business = {
-  name: "JMK Properties",
+  name: "JMK Real Estate",
   category: "Real Estate Consultant",
-  location: "Mysuru, India",
-  phone: "+91 9036074011",
-  phoneHref: "tel:+919036074011",
-  whatsappHref:
-    "https://wa.me/919036074011?text=Hello%20JMK%20Properties%2C%20I%20would%20like%20help%20with%20a%20property%20in%20Mysuru.",
-  mapsEmbed: "https://www.google.com/maps?q=Mysuru,India&output=embed",
+  location: "Betul, Madhya Pradesh",
+  phone: "+91 8349026773",
+  phoneHref: "tel:+918349026773",
+  whatsappHref: "https://wa.me/918349026773",
+  whatsappGroupHref: "#",
+  mapsEmbed: "https://www.google.com/maps?q=Betul,Madhya%20Pradesh&output=embed",
 };
 
 export const navigationLinks = [
@@ -58,55 +58,28 @@ export const serviceItems = [
 ];
 
 export const propertyListings = [
-  {
-    title: "Elegant Villa Plot Package",
-    price: "From ₹72 Lakhs",
-    location: "Vijayanagar 4th Stage, Mysuru",
-    image: "/images/listing-villa.svg",
-    highlight: "Gated-community access",
-  },
-  {
-    title: "Premium Family Apartment",
-    price: "From ₹96 Lakhs",
-    location: "Yadavagiri, Mysuru",
-    image: "/images/listing-apartment.svg",
-    highlight: "Move-in ready interiors",
-  },
-  {
-    title: "High-Growth Investment Plot",
-    price: "From ₹48 Lakhs",
-    location: "Hebbal Growth Zone, Mysuru",
-    image: "/images/listing-investment.svg",
-    highlight: "Strong future appreciation",
-  },
-  {
-    title: "Boutique Independent Home",
-    price: "From ₹1.28 Cr",
-    location: "Gokulam, Mysuru",
-    image: "/images/listing-home.svg",
-    highlight: "Premium neighborhood appeal",
-  },
+  
 ];
 
 export const differentiators = [
   {
-    title: "Verified Properties",
-    description: "Every opportunity is filtered for stronger trust before it reaches your shortlist.",
-    icon: ShieldCheck,
-  },
-  {
-    title: "Transparent Deals",
-    description: "Clear communication, realistic guidance, and no confusing surprises late in the process.",
-    icon: BadgeCheck,
-  },
-  {
-    title: "Local Expertise",
-    description: "Neighborhood insight shaped by Mysuru-specific demand, pricing trends, and buyer priorities.",
+    title: "Local Expertise in Betul",
+    description: "We understand Betul neighborhoods, pricing patterns, and the details that matter before you commit.",
     icon: MapPinned,
   },
   {
-    title: "End-to-End Support",
-    description: "From discovery to documentation, you have one dependable partner through the journey.",
+    title: "Verified Property Listings",
+    description: "Every listing is filtered for trust and clarity before it reaches your shortlist.",
+    icon: ShieldCheck,
+  },
+  {
+    title: "Direct Owner Deals",
+    description: "Connect quickly with serious owners and sellers to reduce delays and keep negotiations simple.",
+    icon: BadgeCheck,
+  },
+  {
+    title: "Fast Response & Support",
+    description: "Quick follow-up on calls and WhatsApp so you can act before the best options disappear.",
     icon: Landmark,
   },
 ];
@@ -114,13 +87,13 @@ export const differentiators = [
 export const testimonials = [
   {
     name: "Arjun N.",
-    detail: "Homebuyer, Vijayanagar",
+    detail: "Homebuyer, Betul",
     quote:
-      "JMK Properties helped us focus only on genuine options, which saved us a lot of time and uncertainty.",
+      "JMK Real Estate helped us focus only on genuine options, which saved us a lot of time and uncertainty.",
   },
   {
     name: "Priya S.",
-    detail: "Investor, Mysuru",
+    detail: "Investor, Madhya Pradesh",
     quote:
       "The guidance felt practical and transparent throughout. We had clarity on both location potential and paperwork.",
   },
@@ -135,7 +108,7 @@ export const testimonials = [
 export const trustHighlights = [
   {
     title: "Local-first guidance",
-    description: "Practical advice shaped by Mysuru’s neighborhoods, buyer behavior, and value pockets.",
+    description: "Practical advice shaped by Betul's neighborhoods, buyer behavior, and value pockets.",
     icon: Sparkles,
   },
   {
@@ -149,4 +122,3 @@ export const trustHighlights = [
     icon: BadgeCheck,
   },
 ];
-

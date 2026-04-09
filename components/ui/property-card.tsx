@@ -29,7 +29,7 @@ export function PropertyCard({
           loading="lazy"
           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
           onError={(event) => {
-            event.currentTarget.src = "/images/fallback.svg";
+            event.currentTarget.src = "/images/listing-fallback.svg";
           }}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[rgba(8,23,45,0.72)] via-transparent to-transparent" />

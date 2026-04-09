@@ -6,7 +6,7 @@ import { SectionHeading } from "@/components/ui/section-heading";
 
 const featurePoints = [
   {
-    title: "Mysuru market understanding",
+    title: "Betul market understanding",
     description: "Guidance rooted in local neighborhoods, emerging corridors, and practical buyer fit.",
     icon: MapPinned,
   },
@@ -29,9 +29,9 @@ export function AboutSection() {
         <div className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">
           <AnimatedSection>
             <SectionHeading
-              eyebrow="About JMK"
-              title="Local expertise, premium guidance, and a process you can trust."
-              description="JMK Properties is built around helping clients make well-informed real estate decisions in Mysuru. Whether you are searching for a family home, a high-potential investment, or support with selling and documentation, the focus stays on clarity, transparency, and dependable execution."
+              eyebrow="About JMK Real Estate"
+              title="Trusted property guidance in Betul"
+              description="JMK Real Estate is a trusted property consultant in Betul, Madhya Pradesh. We help clients buy, sell, and invest in residential and commercial properties with transparency, speed, and strong local knowledge."
             />
           </AnimatedSection>
 
@@ -66,4 +66,3 @@ export function AboutSection() {
     </section>
   );
 }
-

@@ -15,7 +15,7 @@ export function SectionHeading({
 }: SectionHeadingProps) {
   const alignment = align === "center" ? "mx-auto max-w-3xl text-center" : "max-w-2xl";
   const titleColor = tone === "light" ? "text-white" : "text-[var(--navy-950)]";
-  const bodyColor = tone === "light" ? "text-white/70" : "text-[var(--slate-700)]";
+  const bodyColor = tone === "light" ? "text-white/76" : "text-slate-800";
   const eyebrowColor =
     tone === "light"
       ? "bg-[rgba(201,166,107,0.12)] text-[var(--gold-400)]"

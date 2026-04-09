@@ -2,7 +2,7 @@
   "name": "jmk",
   "version": "1.0.0",
   "private": true,
-  "description": "Premium real estate website for JMK Properties in Mysuru.",
+  "description": "Premium real estate website for JMK Real Estate in Betul.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
